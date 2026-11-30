@@ -81,6 +81,9 @@ var CSS=[
 '.kcp-row dd small{display:block;margin-top:2px}',
 '.kcp-row dd small a{font-weight:600;font-size:.88rem}',
 '.kcp-fix{margin:16px 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:.86rem}',
+'.kcp-ver{margin:16px 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:.86rem}',
+'.kcp-ver+.kcp-fix{margin-top:6px;padding-top:0;border-top:0}',
+'.kcp-ver.old{padding:10px 12px;border:0;border-radius:10px;background:#FFF4D6}',
 '.kcp-more{margin:38px 0 0;padding-top:28px;border-top:1px solid var(--line)}',
 '.kcp-more-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 14px}',
 '.kcp-more-h h2{margin:0}',
@@ -253,6 +256,13 @@ function build(d){
   if(mails.length){row('mail','Email',mails.map(function(m){return '<a href="mailto:'+esc(m)+'">'+esc(m)+'</a>';}).join('<br>'));}
   if(web){row('web','Website','<a href="'+esc(web)+'" target="_blank" rel="noopener">'+esc(host(web))+'</a>');}
   h+='</dl>';
+  /* "Last verified" row in the listing's table: when we last checked the program with the organization.
+     Over 6 months old -> say so, so families check before they go. */
+  var ver=(first(src.rows,'Last verified')||{}).t||'';
+  if(ver){
+    var vd=new Date(ver), old=!isNaN(vd.getTime())&&(Date.now()-vd.getTime())>183*864e5;
+    h+='<p class="kcp-ver'+(old?' old':'')+'">Last verified: <b>'+esc(ver)+'</b>'+(old?'. This may be out of date, so check with the organization.':'')+'</p>';
+  }
   h+='<p class="kcp-fix">Something out of date? <a href="/contact/">Let us know</a> and we’ll fix it.</p>';
   h+='</div></aside></div>';
   h+='<div id="kcp-rel"></div>';
