@@ -1,0 +1,111 @@
+{
+ "checked": "2026-12-16T02:07:05Z",
+ "source": "Hawaii Department of Health, Clean Water Branch",
+ "sourceUrl": "https://eha-cloud.doh.hawaii.gov/cwb/#!/landing",
+ "advisories": [
+  {
+   "id": 2216,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Po'ipu Beach Pavilion, Kaua‘i",
+   "location": "Po'ipu Beach Pavilion",
+   "posted": "2026-12-11T17:41:34.6600000",
+   "cause": null,
+   "statewide": false,
+   "lat": 21.8731,
+   "lng": -159.45422,
+   "summary": "A Brown Water Advisory has been issued at Po'ipu Beach Pavilion on Kaua‘i.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2216/details/view"
+  },
+  {
+   "id": 2205,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Kalihiwai Bay Beach Park, Kaua‘i",
+   "location": "Kalihiwai Bay Beach Park",
+   "posted": "2026-12-01T02:13:02.3500000",
+   "cause": "Rain and active runoff from Kalihiwai River",
+   "statewide": false,
+   "lat": 22.21709,
+   "lng": -159.42771,
+   "summary": "A Brown Water Advisory has been issued at Kalihiwai Bay Beach Park on Kaua‘i.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2205/details/view"
+  },
+  {
+   "id": 2201,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Gillin's Beach, Kaua‘i",
+   "location": "Gillin's Beach",
+   "posted": "2026-11-17T00:25:31.7600000",
+   "cause": null,
+   "statewide": false,
+   "lat": 21.88842,
+   "lng": -159.41608,
+   "summary": "A Brown Water Advisory has been issued at Gillin's Beach on Kaua‘i.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2201/details/view"
+  },
+  {
+   "id": 2176,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Pakala (Makaweli), Kaua‘i",
+   "location": "Pakala (Makaweli)",
+   "posted": "2026-10-26T20:44:49.5230000",
+   "cause": "Active stream runoff",
+   "statewide": false,
+   "lat": 21.94,
+   "lng": -159.65101,
+   "summary": "Updated: 11/23/2026 A Brown Water Advisory has been issued at Pakala (Makaweli) on Kaua‘i.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2176/details/view"
+  },
+  {
+   "id": 2167,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Koloa Landing, Kaua‘i",
+   "location": "Koloa Landing",
+   "posted": "2026-10-14T20:57:00.2630000",
+   "cause": "Active stream flow from Waikomo Stream",
+   "statewide": false,
+   "lat": 21.8785,
+   "lng": -159.46849,
+   "summary": "Updated: 12/10/2026.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2167/details/view"
+  },
+  {
+   "id": 2161,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Hanama'ulu Beach, Kaua‘i",
+   "location": "Hanama'ulu Beach",
+   "posted": "2026-10-09T17:14:49.3270000",
+   "cause": "Active stream flow from Hanama'ulu Stream",
+   "statewide": false,
+   "lat": 21.99318,
+   "lng": -159.33976,
+   "summary": "Updated: 12/02/2026.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2161/details/view"
+  },
+  {
+   "id": 2162,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Niumalu Beach Park, Kaua‘i",
+   "location": "Niumalu Beach Park",
+   "posted": "2026-10-09T17:14:33.3370000",
+   "cause": "Active stream flow from Puali Stream and Huleia Stream",
+   "statewide": false,
+   "lat": 21.94933,
+   "lng": -159.36121,
+   "summary": "Updated: 12/10/2026.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2162/details/view"
+  },
+  {
+   "id": 2164,
+   "type": "Brown Water Advisory",
+   "title": "Brown Water Advisory at Waimea Bay Landing, Kaua‘i",
+   "location": "Waimea Bay Landing",
+   "posted": "2026-10-09T17:14:03.4300000",
+   "cause": "Active river flow from Waimea River",
+   "statewide": false,
+   "lat": 21.95268,
+   "lng": -159.67431,
+   "summary": "Updated: 12/10/2026.",
+   "url": "https://eha-cloud.doh.hawaii.gov/cwb/#!/event/2164/details/view"
+  }
+ ]
+}
