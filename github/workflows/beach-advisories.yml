@@ -1,0 +1,41 @@
+name: Update beach advisories
+
+# Copies the Hawaii Department of Health's open Kauai water quality advisories
+# into beach-advisories.json every 30 minutes, for the beach water map.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: beach-advisories
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch advisories
+        run: python scripts/fetch_beach_advisories.py
+
+      - name: Save if changed
+        run: |
+          if git diff --quiet -- beach-advisories.json && git ls-files --error-unmatch beach-advisories.json >/dev/null 2>&1; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add beach-advisories.json
+          git commit -m "Update beach advisories"
+          git pull --rebase
+          git push
