@@ -1050,12 +1050,14 @@ function apply(fit){
 }
 
 /* ---------- events ---------- */
+/* Tells the WordPress page which tile was picked; the WPCode snippet map_tracking_snippet.html passes it to Google Analytics. */
+function track(ev,name){if(window.parent!==window)try{window.parent.postMessage({kcMap:1,event:ev,name:name},'*');}catch(e){}}
 var qt;$('#q').addEventListener('input',function(e){
   S.q=e.target.value.trim();S.tokens=norm(S.q).split(/\s+/).filter(Boolean);
   clearTimeout(qt);qt=setTimeout(function(){apply(true);},180);renderCount();
 });
 $('#qx').addEventListener('click',function(){$('#q').value='';S.q='';S.tokens=[];apply(true);$('#q').focus();});
-$('#tiles').addEventListener('click',function(e){var b=e.target.closest('.tile');if(!b)return;var i=+b.dataset.c;S.cats.has(i)?S.cats.delete(i):S.cats.add(i);S.sub=-1;apply(true);});
+$('#tiles').addEventListener('click',function(e){var b=e.target.closest('.tile');if(!b)return;var i=+b.dataset.c;var on=!S.cats.has(i);on?S.cats.add(i):S.cats.delete(i);S.sub=-1;apply(true);if(on)track('map_tile_click',CATS[i].n);});
 $('#regions').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;S.region=+b.dataset.r;S.city=-1;apply(true);});
 $('#svcs').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;var i=+b.dataset.s;S.svcs.has(i)?S.svcs.delete(i):S.svcs.add(i);apply(true);});
 $('#prices').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;var i=+b.dataset.p;S.prices.has(i)?S.prices.delete(i):S.prices.add(i);apply(true);});
